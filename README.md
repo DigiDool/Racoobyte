@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DigiDool/Racoobyte/releases/download/v0.1.0/Racoobyte-v0.1.0-win-x64.zip"><img src="assets/download.svg" alt="Download Racoobyte v0.1.0 for Windows" width="310"></a>
+  <a href="https://github.com/DigiDool/Racoobyte/releases/download/v0.1.1/Racoobyte-v0.1.1-win-x64.zip"><img src="assets/download.svg" alt="Download Racoobyte v0.1.1 for Windows" width="310"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DigiDool/Racoobyte/releases/tag/v0.1.0">Release notes</a>
+  <a href="https://github.com/DigiDool/Racoobyte/releases/tag/v0.1.1">Release notes</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/DigiDool/Racoobyte/releases">All releases</a>
   &nbsp;·&nbsp;
@@ -62,7 +62,7 @@ The Windows runtime is included. Keep the licence notices with the application. 
 - Close the game before installing or updating mods.
 - Modpacks must match the installed Darktide build.
 - Only install mods and modpacks from sources you trust.
-- v0.1.0 is a preview; desktop and in-game behaviour have not yet been fully verified.
+- v0.1.1 is a preview. Nexus key input has been tested on Windows. In-game verification is ongoing.
 - The release page provides a SHA-256 checksum for the download.
 
 </details>
