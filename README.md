@@ -1,44 +1,76 @@
-<h1 align="center">Racoobyte</h1>
-<p align="center">Game mods &amp; add-ons</p>
 <p align="center">
-  <a href="https://github.com/DigiDool/Racoobyte/releases/download/v0.1.0/Racoobyte-v0.1.0-win-x64.zip"><strong>Download v0.1.0</strong></a> ·
-  <a href="https://github.com/DigiDool/Racoobyte/releases">All releases</a> ·
-  <a href="https://github.com/DigiDool/Racoobyte/issues">Report a bug</a>
+  <img src="assets/racoobyte-banner.svg" alt="Racoobyte — Game mods and add-ons" width="100%">
 </p>
 
-Racoobyte is a free Windows mod manager for Darktide. Install and update your mods, back up your setup and share complete modpacks with friends.
+<p align="center">
+  <a href="https://github.com/DigiDool/Racoobyte/releases/download/v0.1.0/Racoobyte-v0.1.0-win-x64.zip"><img src="assets/download.svg" alt="Download Racoobyte v0.1.0 for Windows" width="310"></a>
+</p>
 
-## Features
+<p align="center">
+  <a href="https://github.com/DigiDool/Racoobyte/releases/tag/v0.1.0">Release notes</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/DigiDool/Racoobyte/releases">All releases</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/DigiDool/Racoobyte/issues">Feedback</a>
+</p>
 
-- Nexus Mods update checks
-- Update multiple mods at once
-- ZIP and 7z mod installation
-- Modpacks with settings, hotkeys and custom HUD layouts
-- Backups and rollback
+Racoobyte is a free Windows mod manager for Darktide. Update your mods together, keep your setup backed up and share your entire modpack with friends, including the settings that make it yours.
 
-## Supported games
+## What you can do
 
-| Game | Status |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Keep mods up to date</strong>
+      <p>Discover installed mods, check Nexus Mods for new releases and update multiple mods in one operation.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Take your setup with you</strong>
+      <p>Export and import complete modpacks with load order, mod settings, hotkeys, custom HUD layouts and assets.</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>Install with confidence</strong>
+      <p>Install ZIP and 7z packages with validation and scoped backups.</p>
+    </td>
+    <td valign="top">
+      <strong>Restore when something breaks</strong>
+      <p>Roll back supported changes without replacing unrelated mods.</p>
+    </td>
+  </tr>
+</table>
+
+## Games
+
+| Game | Support |
 | --- | --- |
-| Warhammer 40,000: Darktide (Steam) | Supported |
-| World of Warcraft | Under development (local add-ons only) |
+| **Warhammer 40,000: Darktide** (Steam) | Available · Mod management, Nexus updates and modpacks |
+| **World of Warcraft** | Under development · Local add-on management only |
 
-## Download
+## Getting started
 
-**[Download Racoobyte v0.1.0 for Windows](https://github.com/DigiDool/Racoobyte/releases/download/v0.1.0/Racoobyte-v0.1.0-win-x64.zip)** ([release notes and checksum](https://github.com/DigiDool/Racoobyte/releases/tag/v0.1.0))
+1. Download the Windows x64 ZIP and extract it to a folder you can write to.
+2. Run `Racoobyte.exe` and select your game.
+3. Connect your Nexus Mods account for online Darktide updates and downloads.
 
-Extract the ZIP and run `Racoobyte.exe`. No separate .NET installation is needed. Keep the included licence notices with the application.
+The Windows runtime is included. Keep the licence notices with the application. Some Nexus Free downloads require browser approval.
 
-This is an early preview. In-game compatibility and desktop behaviour have not yet been fully verified.
+<details>
+<summary><strong>Before installing mods</strong></summary>
 
-Connect your own Nexus Mods account for online updates and downloads. Some downloads require browser approval with a free account.
+- Close the game before installing or updating mods.
+- Modpacks must match the installed Darktide build.
+- Only install mods and modpacks from sources you trust.
+- v0.1.0 is a preview; desktop and in-game behaviour have not yet been fully verified.
+- The release page provides a SHA-256 checksum for the download.
 
-Close the game before installing or updating mods. Modpacks must match the installed Darktide build.
+</details>
 
 ## Feedback
 
-Found a bug or have a suggestion? Open an [issue](https://github.com/DigiDool/Racoobyte/issues).
+Have a feature in mind or found something that doesn't work? [Open an issue](https://github.com/DigiDool/Racoobyte/issues).
 
-## About this repository
+---
 
-This is the official download and support page. Racoobyte's application source is private. Third-party components retain their respective licences.
+<p align="center"><sub>Racoobyte is proprietary freeware. This repository hosts official downloads and support; application source code remains private. Third-party components retain their respective licences.</sub></p>
