@@ -1,7 +1,8 @@
 <h1 align="center">Racoobyte</h1>
 <p align="center">Game mods &amp; add-ons</p>
 <p align="center">
-  <a href="https://github.com/DigiDool/Racoobyte/releases"><strong>Downloads</strong></a> ·
+  <a href="https://github.com/DigiDool/Racoobyte/releases/download/v0.1.0/Racoobyte-v0.1.0-win-x64.zip"><strong>Download v0.1.0</strong></a> ·
+  <a href="https://github.com/DigiDool/Racoobyte/releases">All releases</a> ·
   <a href="https://github.com/DigiDool/Racoobyte/issues">Report a bug</a>
 </p>
 
@@ -24,9 +25,11 @@ Racoobyte is a free Windows mod manager for Darktide. Install and update your mo
 
 ## Download
 
-The first preview, v0.1.0, is being prepared for release.
+**[Download Racoobyte v0.1.0 for Windows](https://github.com/DigiDool/Racoobyte/releases/download/v0.1.0/Racoobyte-v0.1.0-win-x64.zip)** ([release notes and checksum](https://github.com/DigiDool/Racoobyte/releases/tag/v0.1.0))
 
-Once available, download the Windows x64 ZIP from [Releases](https://github.com/DigiDool/Racoobyte/releases), extract it and run `Racoobyte.exe`. No separate .NET installation is needed.
+Extract the ZIP and run `Racoobyte.exe`. No separate .NET installation is needed. Keep the included licence notices with the application.
+
+This is an early preview. In-game compatibility and desktop behaviour have not yet been fully verified.
 
 Connect your own Nexus Mods account for online updates and downloads. Some downloads require browser approval with a free account.
 
